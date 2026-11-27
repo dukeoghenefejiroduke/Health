@@ -1,0 +1,6 @@
+{
+  "name": "HealthTrack SDG 12 — Regional Capacity & Waste Planner",
+  "description": "10Alytics Global Data Hackathon 2026 Track 1 Health analytics and capacity waste simulator across 32 countries and 212 health system regions (2018–2024).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
