@@ -16,7 +16,7 @@ import type {
 } from '../types/healthData';
 
 export const SYNTHETIC_DATA_FOOTER =
-  'Simulated scenario data (10Alytics Health Track, 2018–2024); not real-world performance.';
+  'Simulated scenario data (10Alytics Health Track, 2018–2024); not real-world performance. Initial baseline metrics are working placeholder/starter figures while teammate Grace rests, and can be updated anytime via POST /api/dataset/override.';
 
 export const PANDEMIC_PHASES: {
   phase: PandemicPhase;
